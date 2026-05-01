@@ -10,7 +10,7 @@ namespace Pustok
             var app = builder.Build();
 
             app.UseStaticFiles();
-
+            //gdfh
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}"
